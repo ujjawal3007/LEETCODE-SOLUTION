@@ -56,6 +56,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2149-rearrange-array-elements-by-sign](https://github.com/ujjawal3007/LEETCODE-SOLUTION/tree/master/2149-rearrange-array-elements-by-sign) |
 | [2596-check-knight-tour-configuration](https://github.com/ujjawal3007/LEETCODE-SOLUTION/tree/master/2596-check-knight-tour-configuration) |
 | [2965-find-missing-and-repeated-values](https://github.com/ujjawal3007/LEETCODE-SOLUTION/tree/master/2965-find-missing-and-repeated-values) |
+| [3193-count-the-number-of-inversions](https://github.com/ujjawal3007/LEETCODE-SOLUTION/tree/master/3193-count-the-number-of-inversions) |
 ## Binary Search
 |  |
 | ------- |
@@ -200,6 +201,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0403-frog-jump](https://github.com/ujjawal3007/LEETCODE-SOLUTION/tree/master/0403-frog-jump) |
 | [0509-fibonacci-number](https://github.com/ujjawal3007/LEETCODE-SOLUTION/tree/master/0509-fibonacci-number) |
 | [0847-shortest-path-visiting-all-nodes](https://github.com/ujjawal3007/LEETCODE-SOLUTION/tree/master/0847-shortest-path-visiting-all-nodes) |
+| [3193-count-the-number-of-inversions](https://github.com/ujjawal3007/LEETCODE-SOLUTION/tree/master/3193-count-the-number-of-inversions) |
 ## Recursion
 |  |
 | ------- |
