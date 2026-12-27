@@ -44,6 +44,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0287-find-the-duplicate-number](https://github.com/ujjawal3007/LEETCODE-SOLUTION/tree/master/0287-find-the-duplicate-number) |
 | [0403-frog-jump](https://github.com/ujjawal3007/LEETCODE-SOLUTION/tree/master/0403-frog-jump) |
 | [0485-max-consecutive-ones](https://github.com/ujjawal3007/LEETCODE-SOLUTION/tree/master/0485-max-consecutive-ones) |
+| [0493-reverse-pairs](https://github.com/ujjawal3007/LEETCODE-SOLUTION/tree/master/0493-reverse-pairs) |
 | [0496-next-greater-element-i](https://github.com/ujjawal3007/LEETCODE-SOLUTION/tree/master/0496-next-greater-element-i) |
 | [0540-single-element-in-a-sorted-array](https://github.com/ujjawal3007/LEETCODE-SOLUTION/tree/master/0540-single-element-in-a-sorted-array) |
 | [0560-subarray-sum-equals-k](https://github.com/ujjawal3007/LEETCODE-SOLUTION/tree/master/0560-subarray-sum-equals-k) |
@@ -64,6 +65,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0074-search-a-2d-matrix](https://github.com/ujjawal3007/LEETCODE-SOLUTION/tree/master/0074-search-a-2d-matrix) |
 | [0240-search-a-2d-matrix-ii](https://github.com/ujjawal3007/LEETCODE-SOLUTION/tree/master/0240-search-a-2d-matrix-ii) |
 | [0287-find-the-duplicate-number](https://github.com/ujjawal3007/LEETCODE-SOLUTION/tree/master/0287-find-the-duplicate-number) |
+| [0493-reverse-pairs](https://github.com/ujjawal3007/LEETCODE-SOLUTION/tree/master/0493-reverse-pairs) |
 | [0540-single-element-in-a-sorted-array](https://github.com/ujjawal3007/LEETCODE-SOLUTION/tree/master/0540-single-element-in-a-sorted-array) |
 | [0704-binary-search](https://github.com/ujjawal3007/LEETCODE-SOLUTION/tree/master/0704-binary-search) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/ujjawal3007/LEETCODE-SOLUTION/tree/master/0852-peak-index-in-a-mountain-array) |
@@ -75,6 +77,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0148-sort-list](https://github.com/ujjawal3007/LEETCODE-SOLUTION/tree/master/0148-sort-list) |
 | [0169-majority-element](https://github.com/ujjawal3007/LEETCODE-SOLUTION/tree/master/0169-majority-element) |
 | [0240-search-a-2d-matrix-ii](https://github.com/ujjawal3007/LEETCODE-SOLUTION/tree/master/0240-search-a-2d-matrix-ii) |
+| [0493-reverse-pairs](https://github.com/ujjawal3007/LEETCODE-SOLUTION/tree/master/0493-reverse-pairs) |
 | [1382-balance-a-binary-search-tree](https://github.com/ujjawal3007/LEETCODE-SOLUTION/tree/master/1382-balance-a-binary-search-tree) |
 ## Matrix
 |  |
@@ -514,6 +517,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0148-sort-list](https://github.com/ujjawal3007/LEETCODE-SOLUTION/tree/master/0148-sort-list) |
+| [0493-reverse-pairs](https://github.com/ujjawal3007/LEETCODE-SOLUTION/tree/master/0493-reverse-pairs) |
 ## Graph Theory
 |  |
 | ------- |
@@ -539,4 +543,20 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0126-word-ladder-ii](https://github.com/ujjawal3007/LEETCODE-SOLUTION/tree/master/0126-word-ladder-ii) |
 | [0127-word-ladder](https://github.com/ujjawal3007/LEETCODE-SOLUTION/tree/master/0127-word-ladder) |
+## Binary Indexed Tree
+|  |
+| ------- |
+| [0493-reverse-pairs](https://github.com/ujjawal3007/LEETCODE-SOLUTION/tree/master/0493-reverse-pairs) |
+## Segment Tree
+|  |
+| ------- |
+| [0493-reverse-pairs](https://github.com/ujjawal3007/LEETCODE-SOLUTION/tree/master/0493-reverse-pairs) |
+## Ordered Set
+|  |
+| ------- |
+| [0493-reverse-pairs](https://github.com/ujjawal3007/LEETCODE-SOLUTION/tree/master/0493-reverse-pairs) |
+## Treap
+|  |
+| ------- |
+| [0493-reverse-pairs](https://github.com/ujjawal3007/LEETCODE-SOLUTION/tree/master/0493-reverse-pairs) |
 <!---LeetCode Topics End-->
