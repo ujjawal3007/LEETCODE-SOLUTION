@@ -1,14 +1,13 @@
 class Solution {
 public:
     int search(vector<int>& nums, int tar) {
-        int st = 0;
+        int st = 0; 
         int end = nums.size() - 1;
         while(st <= end) {
-            int mid = st + (end - st / 2);
+            int mid = st + (end - st) / 2;
             if(nums[mid] == tar) {
                 return mid;
             }
-
             if(nums[st] <= nums[mid]) {
                 if(nums[st] <= tar && tar <= nums[mid]) {
                     end = mid - 1;
